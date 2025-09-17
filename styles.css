@@ -1,3 +1,8 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
 * {
   padding: 0;
   margin: 0;
@@ -7,6 +12,73 @@ html,
 body {
   min-height: 100dvh;
 }
-body {
-  /* background: #0f154b; */
+
+.calculator__container {
+  width: 100%;
+  margin: auto;
+}
+
+#calculator__form {
+  background: #28e;
+  border-radius: 0px 0px 40px 40px;
+  margin-bottom: 10px;
+  padding: 20px;
+  text-align: center;
+
+  h1 {
+    color: #fff;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 40px;
+  }
+}
+
+.calculator__showcase {
+  display: grid;
+  gap: 10px;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.calculator__year {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 10px;
+  background: #ccc;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+.year__title {
+  grid-column: 1/-1;
+  text-align: center;
+}
+
+.year__month {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-radius: 10px;
+  padding: 5px;
+  background: #28e;
+
+  .month__title {
+    text-align: center;
+    padding: 5px;
+    grid-column: 1/-1;
+  }
+}
+
+.info__item {
+  display: inline-block;
+}
+
+.info__total {
+  grid-column: 1/-1;
+  text-align: center;
+}
+
+@media screen and (width < 600px) {
+  :root {
+    font-size: 0.8em;
+  }
 }

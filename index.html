@@ -9,10 +9,11 @@
     <script src="./script.js"></script>
   </head>
   <body>
-    <main class="calculator">
-      <h1 class="calculator__title">ISP 5000 Calculator</h1>
-
+    <main class="calculator__container">
+      <!--  -->
       <form action="#" id="calculator__form">
+        <h1 class="calculator__title">ISP 5000 Calculator</h1>
+
         <div class="form__inputGroup">
           <label for="perYear">Per Year:</label>
           <input
@@ -23,6 +24,7 @@
             value="10"
           />
         </div>
+
         <div class="form__inputGroup">
           <label for="perMonth">Per Month:</label>
           <input
@@ -57,126 +59,41 @@
           />
           <span>%</span>
         </div>
+
+        <input type="submit" value="calculate" />
         <!--  -->
       </form>
 
       <div class="calculator__showcase">
-        <section class="calculator__year">
-          <h2 class="year__title">Year 1</h2>
-
-          <article class="year__month">
-            <h3 class="month__title">January</h3>
-
-            <p class="month__info">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">0,00</span>
-              <span class="info__inversion">0,00</span>
-              <span class="info__total">0,00</span>
-            </p>
-          </article>
-
-          <article class="year__month">
-            <h3 class="month__title">February</h3>
-
-            <p class="month__info">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">0,00</span>
-              <span class="info__inversion">0,00</span>
-              <span class="info__total">0,00</span>
-            </p>
-          </article>
-
-          <article class="year__month">
-            <h3 class="month__title">March</h3>
-
-            <p class="month__info">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">0,00</span>
-              <span class="info__inversion">0,00</span>
-              <span class="info__total">0,00</span>
-            </p>
-          </article>
-
-          <article class="year__month">
-            <h3 class="month__title">April</h3>
-
-            <p class="month__info">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">0,00</span>
-              <span class="info__inversion">0,00</span>
-              <span class="info__total">0,00</span>
-            </p>
-          </article>
-
-          <article class="year__month">
-            <h3 class="month__title">May</h3>
-
-            <p class="month__resume">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">+0,00</span>
-              <span class="info__inversion">$0,00</span>
-            </p>
-            <p class="info__total">0,00</p>
-          </article>
-        </section>
+        <!--  -->
 
         <section class="calculator__year">
           <h2 class="year__title">Year 1</h2>
 
           <article class="year__month">
-            <h3 class="month__title">January</h3>
-
-            <p class="month__info">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">0,00</span>
-              <span class="info__inversion">0,00</span>
-              <span class="info__total">0,00</span>
-            </p>
-          </article>
-
-          <article class="year__month">
-            <h3 class="month__title">February</h3>
-
-            <p class="month__info">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">0,00</span>
-              <span class="info__inversion">0,00</span>
-              <span class="info__total">0,00</span>
-            </p>
-          </article>
-
-          <article class="year__month">
-            <h3 class="month__title">March</h3>
-
-            <p class="month__info">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">0,00</span>
-              <span class="info__inversion">0,00</span>
-              <span class="info__total">0,00</span>
-            </p>
-          </article>
-
-          <article class="year__month">
-            <h3 class="month__title">April</h3>
-
-            <p class="month__info">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">0,00</span>
-              <span class="info__inversion">0,00</span>
-              <span class="info__total">0,00</span>
-            </p>
-          </article>
-
-          <article class="year__month">
             <h3 class="month__title">May</h3>
 
-            <p class="month__resume">
-              <span class="info__percentage">%0,00</span>
-              <span class="info__sum">+0,00</span>
-              <span class="info__inversion">$0,00</span>
+            <p>
+              percentage:
+              <span class="info__item info__percentage">0,00</span>
             </p>
-            <p class="info__total">0,00</p>
+
+            <p>
+              acumulated:
+              <span class="info__item info__sum">0,00</span>
+            </p>
+
+            <p>
+              inversion:
+              <span class="info__item info__inversion">0,00</span>
+            </p>
+
+            <p class="info__total">
+              total: <span class="info__total__amount">0,00 </span>
+            </p>
           </article>
+
+          <!--  -->
         </section>
       </div>
       <!--  -->
