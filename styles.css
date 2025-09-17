@@ -33,7 +33,7 @@ body {
   }
 }
 
-.calculator__showcase {
+#calculator__showcase {
   display: grid;
   gap: 10px;
   border-radius: 20px;
@@ -43,8 +43,7 @@ body {
 .calculator__year {
   display: grid;
   grid-template-columns: repeat(1, 1fr);
-  gap: 10px;
-  background: #ccc;
+  background: #28e;
   border-radius: 15px;
   padding: 10px;
 }
@@ -52,29 +51,45 @@ body {
 .year__title {
   grid-column: 1/-1;
   text-align: center;
+  color: #fff;
+  font-size: 1.5em;
+  font-weight: bold;
 }
 
 .year__month {
+  text-align: center;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   border-radius: 10px;
   padding: 5px;
-  background: #28e;
+  margin-top: 10px;
+  background: #fff;
 
   .month__title {
     text-align: center;
     padding: 5px;
     grid-column: 1/-1;
+    margin-bottom: 10px;
   }
 }
 
 .info__item {
   display: inline-block;
+  width: 100%;
+  background: #fff5;
+  outline: solid 1px #000;
+  /* outline-offset: -1px; */
+  padding: 5px;
+  /* border-left-color: #000; */
+  /* border-right-color: #000; */
 }
 
 .info__total {
   grid-column: 1/-1;
   text-align: center;
+  margin-top: 20px;
+  font-size: 1.2em;
+  font-weight: bold;
 }
 
 @media screen and (width < 600px) {

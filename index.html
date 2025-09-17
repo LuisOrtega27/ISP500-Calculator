@@ -6,7 +6,7 @@
     <title>ISP500</title>
 
     <link rel="stylesheet" href="./styles.css" />
-    <script src="./script.js"></script>
+    <script src="./script.js" defer></script>
   </head>
   <body>
     <main class="calculator__container">
@@ -15,22 +15,22 @@
         <h1 class="calculator__title">ISP 5000 Calculator</h1>
 
         <div class="form__inputGroup">
-          <label for="perYear">Per Year:</label>
+          <label for="perYears">Per Year:</label>
           <input
             type="number"
-            id="perYear"
-            name="perYear"
+            id="perYears"
+            name="perYears"
             placeholder="10"
             value="10"
           />
         </div>
 
         <div class="form__inputGroup">
-          <label for="perMonth">Per Month:</label>
+          <label for="perMonths">Per Month:</label>
           <input
             type="number"
-            id="perMonth"
-            name="perMonth"
+            id="perMonths"
+            name="perMonths"
             placeholder="12"
             value="12"
           />
@@ -60,15 +60,15 @@
           <span>%</span>
         </div>
 
-        <input type="submit" value="calculate" />
+        <input type="submit" value="calculate" id="calculator__submitBtn" />
         <!--  -->
       </form>
 
-      <div class="calculator__showcase">
+      <div id="calculator__showcase">
         <!--  -->
-
-        <section class="calculator__year">
-          <h2 class="year__title">Year 1</h2>
+<!-- 
+        <details class="calculator__year">
+          <summary class="year__title">Year 1</summary>
 
           <article class="year__month">
             <h3 class="month__title">May</h3>
@@ -91,10 +91,10 @@
             <p class="info__total">
               total: <span class="info__total__amount">0,00 </span>
             </p>
-          </article>
+          </article> -->
 
-          <!--  -->
-        </section>
+          
+        </details>
       </div>
       <!--  -->
     </main>
